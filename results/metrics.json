@@ -1,0 +1,110 @@
+{
+  "matches": 291,
+  "passes_extracted": 233619,
+  "passes_used": 174658,
+  "kept_share": {
+    "completed": 0.786,
+    "failed": 0.584
+  },
+  "test_passes": 51408,
+  "test_matches": 82,
+  "test_completion_rate": 0.8669,
+  "mean_options": 6.94,
+  "intended_target_accuracy": 0.962,
+  "parameters": 105902,
+  "models": {
+    "length_only": {
+      "choice_log_loss": 1.5918,
+      "choice_top1": 0.3536,
+      "choice_top3": 0.7687,
+      "completion_log_loss": 0.3774,
+      "completion_brier": 0.1108,
+      "completion_auc": 0.619,
+      "completion_calibration_error": 0.0185
+    },
+    "boosted_trees": {
+      "choice_log_loss": 1.1827,
+      "choice_top1": 0.5534,
+      "choice_top3": 0.8908,
+      "completion_log_loss": 0.2286,
+      "completion_brier": 0.0715,
+      "completion_auc": 0.9197,
+      "completion_calibration_error": 0.0079
+    },
+    "transformer": {
+      "choice_log_loss": 1.1135,
+      "choice_top1": 0.577,
+      "choice_top3": 0.8994,
+      "completion_log_loss": 0.2262,
+      "completion_brier": 0.0708,
+      "completion_auc": 0.9216,
+      "completion_calibration_error": 0.0073
+    },
+    "average": {
+      "choice_log_loss": 1.1249,
+      "choice_top1": 0.5799,
+      "choice_top3": 0.9002,
+      "completion_log_loss": 0.2248,
+      "completion_brier": 0.0702,
+      "completion_auc": 0.9232,
+      "completion_calibration_error": 0.0096
+    }
+  },
+  "transformer_minus_trees": {
+    "choice": {
+      "diff": -0.0692,
+      "ci": [
+        -0.0733,
+        -0.0649
+      ]
+    },
+    "choice_top1": {
+      "diff": 0.0236,
+      "ci": [
+        0.0204,
+        0.0271
+      ]
+    },
+    "completion": {
+      "diff": -0.0024,
+      "ci": [
+        -0.0039,
+        -0.0009
+      ]
+    }
+  },
+  "value": {
+    "corr_with_future_xg": 0.3347,
+    "deciles_predicted": [
+      -0.0028,
+      0.0,
+      0.0007,
+      0.0018,
+      0.0027,
+      0.0037,
+      0.0049,
+      0.0068,
+      0.0113,
+      0.0384
+    ],
+    "deciles_observed": [
+      -0.0029,
+      0.0005,
+      0.0013,
+      0.0021,
+      0.003,
+      0.0041,
+      0.0053,
+      0.0074,
+      0.0113,
+      0.0354
+    ]
+  },
+  "reliability": {
+    "players": 159,
+    "min_passes": 100,
+    "decision": 0.38,
+    "execution": 0.33,
+    "completion_over_expected": 0.33
+  }
+}

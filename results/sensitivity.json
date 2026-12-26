@@ -1,0 +1,7 @@
+{
+  "all test passes": 0.922,
+  "failed passes within 1 yard of a teammate's line": 0.908,
+  "failed passes within 2 yards": 0.912,
+  "only options a typical player picks at least 5% of the time": 0.923,
+  "same labelling rule for completed and failed passes": 0.921
+}

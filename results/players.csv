@@ -1,0 +1,160 @@
+player,team,competition,line,passes,completion,expected,decision_per_100,execution_per_100
+Klara Bühl,Germany Women's,Women's Euro 2025,ATT,125,0.672,0.69,0.126,-0.072
+Sakina Karchaoui,France Women's,Women's Euro 2025,MID,118,0.754,0.77,0.122,-0.034
+Ingrid Filippa Angeldal,Sweden Women's,Women's Euro 2025,MID,124,0.71,0.766,0.121,-0.162
+Arda Güler,Turkey,Euro 2024,ATT,127,0.913,0.855,0.118,0.17
+Lamine Yamal Nasraoui Ebana,Spain,Euro 2024,ATT,138,0.819,0.755,0.101,0.416
+Marcel Sabitzer,Austria,Euro 2024,ATT,109,0.771,0.793,0.097,-0.182
+Toni Kroos,Germany,Euro 2024,MID,385,0.958,0.913,0.09,0.104
+Nicholas Williams Arthuer,Spain,Euro 2024,ATT,131,0.855,0.765,0.083,0.244
+Bruno Miguel Borges Fernandes,Portugal,Euro 2024,MID,174,0.77,0.838,0.079,-0.222
+Ella Toone,England Women's,Women's Euro 2025,MID,113,0.814,0.813,0.073,-0.059
+Giorgi Kochorashvili,Georgia,Euro 2024,MID,133,0.917,0.87,0.073,0.052
+Joey Veerman,Netherlands,Euro 2024,MID,104,0.846,0.864,0.072,0.052
+Ferdi Erenay Kadıoğlu,Turkey,Euro 2024,DEF,174,0.856,0.859,0.07,-0.02
+Eveliina Summanen,WNT Finland,Women's Euro 2025,MID,137,0.854,0.871,0.069,-0.036
+Gun Nathalie Björn,Sweden Women's,Women's Euro 2025,DEF,107,0.907,0.887,0.063,-0.003
+Bukayo Saka,England,Euro 2024,ATT,192,0.844,0.789,0.053,0.095
+Manuela Giugliano,Italy Women's,Women's Euro 2025,MID,117,0.778,0.809,0.049,0.11
+Alexia Putellas Segura,Spain Women's,Women's Euro 2025,MID,309,0.864,0.828,0.048,0.205
+Strahinja Pavlović,Serbia,Euro 2024,DEF,114,0.807,0.845,0.048,-0.145
+Jamal Musiala,Germany,Euro 2024,ATT,139,0.878,0.853,0.045,-0.03
+Grant Campbell Hanley,Scotland,Euro 2024,DEF,104,0.875,0.904,0.045,-0.031
+Luka Modrić,Croatia,Euro 2024,MID,167,0.91,0.885,0.042,-0.062
+Manuel Obafemi Akanji,Switzerland,Euro 2024,DEF,240,0.954,0.939,0.04,-0.007
+Daniel Olmo Carvajal,Spain,Euro 2024,MID,135,0.822,0.798,0.037,-0.079
+Natalia Kuikka,WNT Finland,Women's Euro 2025,DEF,115,0.913,0.9,0.036,0.003
+Kaan Ayhan,Turkey,Euro 2024,MID,134,0.925,0.873,0.036,0.075
+Stanislav Lobotka,Slovakia,Euro 2024,MID,177,0.944,0.916,0.035,0.018
+Kristjan Asllani,Albania,Euro 2024,MID,117,0.949,0.919,0.035,0.007
+Antonio Rüdiger,Germany,Euro 2024,DEF,291,0.959,0.942,0.034,0.061
+Keira Walsh,England Women's,Women's Euro 2025,MID,222,0.847,0.826,0.033,0.07
+Alex Greenwood,England Women's,Women's Euro 2025,DEF,248,0.839,0.842,0.033,0.148
+Mikel Merino Zazón,Spain,Euro 2024,MID,100,0.87,0.846,0.031,-0.208
+Samet Akaydin,Turkey,Euro 2024,DEF,139,0.928,0.923,0.031,0.007
+Alexander Hartmann Bah,Denmark,Euro 2024,DEF,100,0.84,0.794,0.03,-0.122
+Adrien Rabiot,France,Euro 2024,MID,176,0.926,0.902,0.03,0.132
+Ousmane Dembélé,France,Euro 2024,ATT,107,0.692,0.694,0.029,-0.344
+Cecilia Salvai,Italy Women's,Women's Euro 2025,DEF,132,0.864,0.864,0.028,0.043
+Alice Sombath,France Women's,Women's Euro 2025,DEF,102,0.941,0.929,0.028,0.006
+Georgia Stanway,England Women's,Women's Euro 2025,MID,135,0.881,0.845,0.028,0.09
+Timothy Castagne,Belgium,Euro 2024,DEF,125,0.848,0.844,0.027,-0.169
+Jules Koundé,France,Euro 2024,DEF,232,0.828,0.839,0.026,-0.057
+Nicolas Seiwald,Austria,Euro 2024,MID,172,0.924,0.909,0.025,0.035
+Kevin De Bruyne,Belgium,Euro 2024,MID,121,0.793,0.823,0.024,-0.258
+Jude Bellingham,England,Euro 2024,MID,279,0.867,0.865,0.024,-0.095
+Patricia Guijarro Gutiérrez,Spain Women's,Women's Euro 2025,MID,396,0.909,0.87,0.023,0.073
+Selma Bacha,France Women's,Women's Euro 2025,DEF,135,0.822,0.81,0.023,-0.055
+Oleksandr Zinchenko,Ukraine,Euro 2024,DEF,104,0.913,0.899,0.023,0.072
+Aurélien Djani Tchouaméni,France,Euro 2024,MID,283,0.933,0.93,0.021,0.008
+Jordan Pickford,England,Euro 2024,GK,121,0.942,0.932,0.02,0.009
+Robert Andrich,Germany,Euro 2024,MID,183,0.929,0.89,0.019,0.021
+Kieran Trippier,England,Euro 2024,DEF,222,0.896,0.878,0.017,0.064
+Irene Paredes Hernandez,Spain Women's,Women's Euro 2025,DEF,340,0.953,0.943,0.016,0.039
+Fabian Lukas Schär,Switzerland,Euro 2024,DEF,145,0.876,0.87,0.016,-0.002
+Laia Aleixandri López,Spain Women's,Women's Euro 2025,DEF,257,0.969,0.945,0.015,0.02
+Janina Minge,Germany Women's,Women's Euro 2025,DEF,190,0.963,0.947,0.015,-0.009
+Giovanni Di Lorenzo,Italy,Euro 2024,DEF,198,0.924,0.891,0.015,-0.037
+Mateo Kovačić,Croatia,Euro 2024,MID,138,0.964,0.911,0.015,0.12
+Joachim Andersen,Denmark,Euro 2024,DEF,210,0.929,0.901,0.015,0.026
+Vitor Machado Ferreira,Portugal,Euro 2024,MID,246,0.939,0.908,0.014,0.053
+Unai Simón Mendibil,Spain,Euro 2024,GK,102,0.941,0.934,0.012,-0.005
+Stefan Posch,Austria,Euro 2024,DEF,106,0.802,0.774,0.011,0.183
+Jerdy Schouten,Netherlands,Euro 2024,MID,234,0.94,0.903,0.011,0.042
+João Pedro Cavaco Cancelo,Portugal,Euro 2024,DEF,157,0.847,0.838,0.011,0.038
+Jannik Vestergaard,Denmark,Euro 2024,DEF,205,0.99,0.947,0.011,0.043
+Stefan de Vrij,Netherlands,Euro 2024,DEF,275,0.931,0.926,0.01,-0.012
+Abdülkerim Bardakcı,Turkey,Euro 2024,DEF,136,0.934,0.938,0.01,0.05
+João Maria Lobo Alves Palhinha Gonçalves,Portugal,Euro 2024,MID,137,0.891,0.903,0.009,-0.07
+Piotr Zieliński,Poland,Euro 2024,MID,106,0.906,0.877,0.009,0.007
+John Stones,England,Euro 2024,DEF,422,0.96,0.953,0.008,0.004
+Lia Wälti,Switzerland Women's,Women's Euro 2025,MID,144,0.84,0.839,0.007,0.042
+Riccardo Calafiori,Italy,Euro 2024,DEF,171,0.942,0.936,0.007,0.017
+Jonathan Tah,Germany,Euro 2024,DEF,236,0.97,0.955,0.007,-0.028
+Tuva Hansen,Norway Women's,Women's Euro 2025,DEF,120,0.883,0.914,0.006,-0.042
+Pierre-Emile Højbjerg,Denmark,Euro 2024,MID,224,0.915,0.895,0.006,0.045
+Dayotchanculle Upamecano,France,Euro 2024,DEF,242,0.955,0.943,0.005,0.027
+N'Golo Kanté,France,Euro 2024,MID,243,0.926,0.895,0.005,0.069
+Fabián Ruiz Peña,Spain,Euro 2024,MID,299,0.88,0.89,0.004,-0.109
+Kylian Mbappé Lottin,France,Euro 2024,ATT,130,0.869,0.813,0.003,0.183
+Lucy Bronze,England Women's,Women's Euro 2025,DEF,241,0.759,0.776,0.002,0.078
+Elena Linari,Italy Women's,Women's Euro 2025,DEF,127,0.882,0.889,0.002,0.005
+Aitana Bonmati Conca,Spain Women's,Women's Euro 2025,MID,258,0.884,0.837,0.001,0.125
+Mykola Matvienko,Ukraine,Euro 2024,DEF,155,0.987,0.943,0.001,0.05
+Leah Williamson,England Women's,Women's Euro 2025,DEF,251,0.888,0.895,0.001,-0.025
+Declan Rice,England,Euro 2024,MID,408,0.941,0.925,0.001,-0.004
+Christian Dannemann Eriksen,Denmark,Euro 2024,MID,134,0.828,0.837,0.001,-0.15
+Virgil van Dijk,Netherlands,Euro 2024,DEF,248,0.948,0.938,-0.0,0.011
+Marcelo Brozović,Croatia,Euro 2024,MID,144,0.91,0.907,-0.0,-0.008
+Alessandro Bastoni,Italy,Euro 2024,DEF,225,0.938,0.93,-0.0,-0.017
+Berat Djimsiti,Albania,Euro 2024,DEF,108,0.926,0.932,-0.0,-0.024
+María Méndez Fernández,Spain Women's,Women's Euro 2025,DEF,188,0.957,0.947,-0.002,0.006
+Maximilian Mittelstädt,Germany,Euro 2024,DEF,152,0.875,0.842,-0.002,0.132
+Lauren Hemp,England Women's,Women's Euro 2025,ATT,127,0.677,0.669,-0.003,-0.015
+Andreas Christensen,Denmark,Euro 2024,DEF,183,0.956,0.942,-0.003,0.051
+Aymeric Laporte,Spain,Euro 2024,DEF,351,0.943,0.931,-0.003,0.015
+Amadou Onana,Belgium,Euro 2024,MID,166,0.928,0.915,-0.004,0.013
+Wout Faes,Belgium,Euro 2024,DEF,191,0.921,0.943,-0.004,-0.018
+Gonçalo Bernardo Inácio,Portugal,Euro 2024,DEF,111,0.901,0.916,-0.004,-0.057
+Kléper Laveran Lima Ferreira,Portugal,Euro 2024,DEF,315,0.946,0.964,-0.006,-0.019
+Rebecca Knaak,Germany Women's,Women's Euro 2025,DEF,158,0.918,0.916,-0.007,-0.026
+Illia Zabarnyi,Ukraine,Euro 2024,DEF,127,0.961,0.947,-0.007,0.006
+Milos Veljkovic,Serbia,Euro 2024,DEF,143,0.93,0.921,-0.008,0.017
+Nuno Mendes,Portugal,Euro 2024,DEF,221,0.914,0.909,-0.01,-0.076
+María Francesca Caldentey Oliver,Spain Women's,Women's Euro 2025,ATT,310,0.813,0.783,-0.01,0.024
+Lauren James,England Women's,Women's Euro 2025,ATT,115,0.843,0.742,-0.011,0.403
+Eva Nyström,WNT Finland,Women's Euro 2025,DEF,169,0.953,0.943,-0.012,-0.009
+Rúben Santos Gato Alves Dias,Portugal,Euro 2024,DEF,294,0.949,0.946,-0.014,-0.019
+Joshua Kimmich,Germany,Euro 2024,DEF,257,0.914,0.88,-0.014,0.161
+Denis Vavro,Slovakia,Euro 2024,DEF,151,0.868,0.896,-0.015,-0.051
+Nikola Milenković,Serbia,Euro 2024,DEF,156,0.974,0.957,-0.015,-0.019
+William Saliba,France,Euro 2024,DEF,266,0.97,0.953,-0.017,0.005
+Remo Freuler,Switzerland,Euro 2024,MID,178,0.91,0.89,-0.017,0.019
+Tijjani Reijnders,Netherlands,Euro 2024,MID,200,0.95,0.934,-0.017,0.005
+Kevin Danso,Austria,Euro 2024,DEF,116,0.922,0.928,-0.017,-0.061
+Kyle Walker,England,Euro 2024,DEF,333,0.898,0.895,-0.018,-0.061
+Saša Lukić,Serbia,Euro 2024,MID,120,0.958,0.928,-0.018,0.001
+Mert Müldür,Turkey,Euro 2024,DEF,100,0.82,0.818,-0.019,-0.13
+Hakan Çalhanoğlu,Turkey,Euro 2024,MID,181,0.956,0.925,-0.019,0.009
+Nathan Aké,Netherlands,Euro 2024,DEF,168,0.911,0.896,-0.02,0.041
+Ricardo Iván Rodríguez Araya,Switzerland,Euro 2024,DEF,181,0.901,0.869,-0.02,0.053
+Rodrigo Hernández Cascante,Spain,Euro 2024,MID,327,0.948,0.904,-0.02,0.074
+Florian Wirtz,Germany,Euro 2024,ATT,150,0.927,0.853,-0.021,0.173
+Marc Guehi,England,Euro 2024,DEF,323,0.957,0.946,-0.021,0.022
+Onema Grace Geyoro,France Women's,Women's Euro 2025,MID,106,0.868,0.867,-0.021,-0.032
+Claudia Pina Medina,Spain Women's,Women's Euro 2025,ATT,124,0.798,0.768,-0.021,-0.13
+Robin Aime Robert Le Normand,Spain,Euro 2024,DEF,256,0.949,0.944,-0.022,-0.008
+Milan Škriniar,Slovakia,Euro 2024,DEF,189,0.952,0.931,-0.023,0.034
+Arthur Theate,Belgium,Euro 2024,DEF,109,0.927,0.931,-0.026,-0.007
+Granit Xhaka,Switzerland,Euro 2024,MID,315,0.94,0.898,-0.027,0.07
+Ivan Ilić,Serbia,Euro 2024,MID,110,0.945,0.927,-0.028,0.078
+Joško Gvardiol,Croatia,Euro 2024,DEF,119,0.924,0.905,-0.029,0.008
+Jessica Carter,England Women's,Women's Euro 2025,DEF,175,0.92,0.94,-0.03,-0.013
+Florian Grillitsch,Austria,Euro 2024,MID,117,0.889,0.894,-0.031,0.052
+Olga  Carmona García,Spain Women's,Women's Euro 2025,DEF,205,0.839,0.823,-0.032,0.137
+Jan Vertonghen,Belgium,Euro 2024,DEF,150,0.96,0.972,-0.033,-0.02
+Xavi Simons,Netherlands,Euro 2024,MID,127,0.85,0.861,-0.033,-0.185
+Morten Hjulmand,Denmark,Euro 2024,MID,165,0.909,0.916,-0.036,-0.081
+Oriane Jean-François,France Women's,Women's Euro 2025,MID,100,0.87,0.855,-0.037,0.05
+Bernardo Mota Veiga de Carvalho e Silva,Portugal,Euro 2024,MID,178,0.899,0.882,-0.038,0.081
+Theo Bernard François Hernández,France,Euro 2024,DEF,260,0.923,0.893,-0.039,0.031
+Josip Šutalo,Croatia,Euro 2024,DEF,148,0.959,0.954,-0.041,-0.004
+Kobbie Mainoo,England,Euro 2024,MID,161,0.944,0.908,-0.043,0.059
+Nicolò Barella,Italy,Euro 2024,MID,188,0.952,0.938,-0.044,0.067
+Callum McGregor,Scotland,Euro 2024,MID,100,0.94,0.928,-0.047,-0.001
+Phil Foden,England,Euro 2024,ATT,282,0.904,0.906,-0.048,-0.034
+Noelle Maritz,Switzerland Women's,Women's Euro 2025,DEF,126,0.802,0.839,-0.052,0.043
+Adam Gnezda Čerin,Slovenia,Euro 2024,MID,100,0.86,0.862,-0.052,-0.051
+Jorge Luiz Frello Filho,Italy,Euro 2024,MID,191,0.932,0.937,-0.053,0.004
+Ondrej Duda,Slovakia,Euro 2024,MID,122,0.852,0.888,-0.057,-0.107
+Elisa Senß,Germany Women's,Women's Euro 2025,MID,119,0.908,0.859,-0.057,0.078
+İlkay Gündoğan,Germany,Euro 2024,MID,131,0.901,0.892,-0.06,-0.022
+Marc Cucurella Saseta,Spain,Euro 2024,DEF,204,0.907,0.869,-0.076,0.024
+Victoria López,Spain Women's,Women's Euro 2025,MID,107,0.86,0.813,-0.081,0.158
+Ona Batlle Pascual,Spain Women's,Women's Euro 2025,DEF,271,0.893,0.845,-0.083,0.226
+Antoine Griezmann,France,Euro 2024,MID,119,0.832,0.823,-0.083,0.02
+Daniel Carvajal Ramos,Spain,Euro 2024,DEF,204,0.892,0.867,-0.088,-0.056
+Michel Aebischer,Switzerland,Euro 2024,DEF,158,0.899,0.859,-0.098,0.039
+Géraldine Reuteler,Switzerland Women's,Women's Euro 2025,MID,103,0.845,0.822,-0.104,0.067
+Denzel Dumfries,Netherlands,Euro 2024,DEF,134,0.881,0.848,-0.11,0.049
+Oona Siren,WNT Finland,Women's Euro 2025,MID,116,0.905,0.88,-0.119,0.075
