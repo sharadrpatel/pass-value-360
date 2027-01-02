@@ -1,41 +1,73 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>What would you pass?</title>
 <meta name="claude:search" content="A soccer decision game. Each round shows a real frozen moment from a match with every visible player on a chalk tactics board; you tap the teammate you would pass to, then see what the player did and what a model thinks each option was worth. Also known as a passing quiz, expected value pass explorer, or 360 freeze-frame game.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--turf:#12573c;--stripe:#165f43;--deep:#0b3b29;--chalk:#f4f7ee;--soft:#c5dacb;--ball:#ffd23f}
-*{box-sizing:border-box;min-width:0}
-body{background:var(--deep);color:var(--chalk);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-main{max-width:1180px;margin:auto;padding-block:20px 48px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));display:grid;gap:20px 36px}
-h1,h2,.big{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0}
-h1{font-size:clamp(32px,6vw,48px)}h2{font-size:27px}
-p{margin:0;max-width:68ch}header p{max-width:none}.soft{color:var(--soft)}small{font-size:14px;color:var(--soft)}
-#board{width:100%;height:auto;display:block;border-radius:6px;touch-action:manipulation}
-.o{cursor:pointer;outline:none}.o:focus-visible .ring{stroke:var(--ball);stroke-width:.7}.o:hover .ring{fill:#ffffff33}
-.done .o{cursor:default}text{font:600 3.3px Barlow,sans-serif;fill:var(--chalk)}
-.info{display:grid;gap:16px;align-content:start}
-.bar{display:grid;grid-template-columns:9.5em 1fr 2.6em;gap:10px;align-items:center;padding-block:3px}
-.bar i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--soft);min-width:2px}.bar b{text-align:right;font-variant-numeric:tabular-nums}
-.you i{background:var(--ball)}
-nav{display:flex;gap:10px;flex-wrap:wrap}
-button{min-height:44px;padding:0 20px;border-radius:6px;border:1.5px solid var(--chalk);background:none;color:var(--chalk);font:600 16px Barlow,sans-serif;cursor:pointer}
-button.main{background:var(--ball);border-color:var(--ball);color:#1c1a08}button:disabled{opacity:.4;cursor:default}
-button:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
-.key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
-.tally{display:flex;gap:28px}.big{font-size:38px;font-weight:700}
-@media(min-width:860px){main{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}header{grid-column:1/-1}}
+/* Shared look for the demos. Colours and type come from sharadrpatel.com (src/styles/tokens.css).
+   Rules of the style:
+   1. The figure is drawn straight on the page: no card, no coloured band, no rounded box.
+   2. Ink and hairlines for everything, one red for the thing to look at.
+   3. The sentence next to a figure is its legend. Coloured words match coloured marks.
+   4. Controls are words and thin lines. A control that is on is underlined in red. */
+:root{color-scheme:light dark;
+--paper:light-dark(#faf9f7,#0f0c0b);--wash:light-dark(#efe8e4,#1f1816);--rule:light-dark(#ddd5cf,#352c28);--rule2:light-dark(#b0a199,#6b5a53);
+--ink:light-dark(#1a100e,#f4ece8);--ink2:light-dark(#4a3f3a,#cbbdb6);--ink3:light-dark(#6b5f59,#a29289);--mark:light-dark(#b02a18,#f0836d);
+--display:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;--text:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--text);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.75rem,1.7rem + 4.4vw,5rem);line-height:1;letter-spacing:-.012em}
+h2{font-size:clamp(1.8rem,1.5rem + 1.2vw,2.5rem);line-height:1.12}
+h3{font-size:1.4rem;line-height:1.2}
+p{margin:0;max-width:41rem;text-wrap:pretty}a{color:inherit;text-decoration-color:var(--rule2);text-underline-offset:.22em}a:hover{text-decoration-color:var(--mark)}
+small{font-size:.9rem;color:var(--ink3)}
+.home{display:flex;justify-content:space-between;gap:24px;font-size:.95rem;color:var(--ink2);margin-bottom:clamp(2rem,1rem + 4vw,4.5rem)}.home a{text-decoration:none;padding-block:10px}.home a:hover{text-decoration:underline}
+.red{color:var(--mark)}.grey{color:var(--ink3)}
+button{font:500 1rem/1.2 var(--text);color:var(--ink3);background:none;border:0;border-radius:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline 1px var(--rule2);text-underline-offset:.4em}
+button:hover{color:var(--ink);text-decoration-color:var(--ink)}
+button[aria-pressed=true]{color:var(--ink);text-decoration:underline 2px var(--mark)}
+button.play{color:var(--ink);font-weight:650;min-width:3.4em;text-align:left;text-decoration:none}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--mark);outline-offset:4px}
+select,input:not([type=range]):not([type=checkbox]){font:400 1rem/1.3 var(--text);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--ink);border-radius:0;min-height:44px;padding:0 24px 0 0;max-width:100%}
+select{appearance:none;cursor:pointer;background:linear-gradient(45deg,#0000 50%,var(--ink) 50%) right 6px center/5px 5px no-repeat,linear-gradient(135deg,var(--ink) 50%,#0000 50%) right 1px center/5px 5px no-repeat}
+select option{background:var(--paper);color:var(--ink)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;cursor:pointer;background:linear-gradient(var(--rule2),var(--rule2)) center/100% 1px no-repeat}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;border-radius:50%;background:var(--ink);border:0;box-shadow:0 0 0 5px var(--paper)}
+input[type=range]::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--ink);border:0;box-shadow:0 0 0 5px var(--paper)}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--mark)}
+
+main{max-width:calc(1180px + 10vw);margin:auto;padding:calc(env(safe-area-inset-top,0px) + 12px) max(5vw,20px,env(safe-area-inset-left,0px)) 5rem}
+.lede{margin-top:1.1rem;font-size:1.2rem;line-height:1.5;color:var(--ink2)}
+.play{display:grid;gap:clamp(2rem,5vw,4.5rem);margin-top:clamp(1.6rem,3.5vw,3rem);align-items:start}@media(min-width:860px){.play{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+#board{width:100%;height:auto;display:block;touch-action:manipulation;overflow:hidden}
+.o{cursor:pointer;outline:none}.o:focus-visible .ring{stroke:var(--mark);stroke-width:.7}.o:not([aria-label*=value]):hover .ring{fill:var(--wash)}.done .o{cursor:default}
+#board text{font:400 3.5px var(--display);fill:var(--ink)}
+.key{margin-top:1.2rem;color:var(--ink2);font-size:1rem}.soft{color:var(--ink2);margin-top:.5rem}
+#reveal{margin-top:1.6rem}#reveal>p+p{margin-block:.8rem 1.4rem!important;color:var(--ink2)}
+.bar{display:grid;grid-template-columns:8em 1fr 2.6em;gap:12px;align-items:center;padding-block:9px;border-top:1px solid var(--rule)}
+.bar i{display:block;height:5px;background:var(--ink);min-width:2px}.bar b{font-weight:400;text-align:right;font-variant-numeric:tabular-nums}.you i{background:var(--mark)}.you,.you b{color:var(--mark)}
+nav{display:flex;gap:28px;margin-top:1.2rem}button.main{color:var(--ink);text-decoration:underline 2px var(--mark)}
+.tally{display:flex;gap:40px;margin-top:1.6rem}.big{font:400 3rem/1.1 var(--display)}.note{display:block;margin-top:2.4rem;line-height:1.55}
 </style>
 <main>
-<header><h1>What would you pass?</h1><p class="soft">Real moments from Euro 2024 and Women’s Euro 2025. You have the ball. Tap a teammate.</p></header>
+<div class="home"><a href="https://www.sharadrpatel.com/">Sharad Patel</a><a href="https://github.com/sharadrpatel/pass-value-360">Code</a></div>
+<h1>What would you pass?</h1><p class="lede">Real moments from Euro 2024 and Women’s Euro 2025. You have the ball. Tap a teammate.</p>
+<div class="play">
 <div><svg id="board" viewBox="0 0 80 82" role="group" aria-label="Tactics board, attacking upwards"></svg>
-<div class="key" style="margin-top:10px"><span>Yellow dot: you</span><span>Circles: teammates</span><span>Crosses: opponents</span><span>Attacking up</span></div></div>
+<p class="key">You are the <span class="red">red dot</span>. Circles are your teammates and crosses are opponents. You’re attacking up the page.</p></div>
 <section class="info" aria-live="polite">
-<div><h2 id="who"></h2><p class="soft" id="match"></p></div>
+<h2 id="who"></h2><p class="soft" id="match"></p>
 <div id="reveal"></div>
 <nav><button id="prev">Back</button><button id="next" class="main">Next</button></nav>
 <div class="tally" id="tally"></div>
-<small>Value is the model’s estimate of goals the pass is worth over the next 15 seconds, times 1,000, allowing for the chance it gets cut out. The model never saw these tournaments in training. It sees a still frame, so it can’t tell who is sprinting. Situations were drawn at random from passes in the attacking half with real choices on. Player positions: StatsBomb open data.</small>
-</section>
+<small class="note">Value is the model’s estimate of goals the pass is worth over the next 15 seconds, times 1,000, allowing for the chance it gets cut out. The model never saw these tournaments in training. It sees a still frame, so it can’t tell who is sprinting. Situations were drawn at random from passes in the attacking half with real choices on. Player positions: StatsBomb open data.</small>
+</section></div>
 </main>
 <script>
 {
@@ -44,20 +76,19 @@ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>'
 let at=0,ans={};
 try{ans=JSON.parse(localStorage.getItem('wwyp')||'{}')}catch{}
 const X=p=>p[1],Y=p=>120-p[0];
-const pitch=[...Array(8)].map((_,i)=>`<rect x="0" y="${i*10.25}" width="80" height="10.3" fill="var(--${i%2?'turf':'stripe'})"/>`).join('')+
-`<g fill="none" stroke="var(--chalk)" stroke-opacity=".6" stroke-width=".3"><path d="M.3 82V.3H79.7V82M0 60H80M18 .3V18H62V.3M30 .3V6H50V.3"/><circle cx="40" cy="60" r="10"/><path d="M32 18a10 10 0 0 0 16 0"/></g><path d="M36 .4H44" stroke="var(--chalk)" stroke-width="1"/>`;
+const pitch=`<g fill="none" stroke="var(--rule2)" stroke-width=".18"><path d="M.3 82V.3H79.7V82M0 60H80M18 .3V18H62V.3M30 .3V6H50V.3"/><circle cx="40" cy="60" r="10"/><path d="M32 18a10 10 0 0 0 16 0"/></g><path d="M36 .3H44" stroke="var(--ink)" stroke-width=".6"/>`;
 const pct=v=>v>.99?'>99%':v<.01?'<1%':Math.round(v*100)+'%',num=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(0);
 function draw(){
  const s=S[at],a=ans[at],done=a!=null,best=s.opts.reduce((b,o,i)=>o[4]>s.opts[b][4]?i:b,0);
  let g=pitch;
- if(done)g+=s.opts.map((o,i)=>`<line x1="${X(s.ball)}" y1="${Y(s.ball)}" x2="${X(o)}" y2="${Y(o)}" stroke="${i==a?'var(--ball)':'var(--chalk)'}" stroke-opacity="${i==a||i==s.pick?1:.35}" stroke-width="${i==a||i==s.pick?.7:.35}" ${i==s.pick&&!s.ok?'stroke-dasharray="1.6 1.1"':''}/>`).join('');
- g+=s.foes.map(f=>`<path d="M${X(f)-1.1} ${Y(f)-1.1}l2.2 2.2m0-2.2l-2.2 2.2" stroke="var(--chalk)" stroke-width=".65" stroke-linecap="round" opacity=".8"/>`).join('');
+ if(done)g+=s.opts.map((o,i)=>`<line x1="${X(s.ball)}" y1="${Y(s.ball)}" x2="${X(o)}" y2="${Y(o)}" stroke="${i==a?'var(--mark)':'var(--ink)'}" stroke-opacity="${i==a||i==s.pick?1:.35}" stroke-width="${i==a||i==s.pick?.4:.18}" ${i==s.pick&&!s.ok?'stroke-dasharray="1.6 1.1"':''}/>`).join('');
+ g+=s.foes.map(f=>`<path d="M${X(f)-1.1} ${Y(f)-1.1}l2.2 2.2m0-2.2l-2.2 2.2" stroke="var(--ink3)" stroke-width=".28"/>`).join('');
  g+=s.opts.map((o,i)=>{const lab=`Teammate ${i+1}`+(done?`, arrives ${pct(o[3])}, value ${num(o[4])}`:'');
-  return`<g class="o" data-i="${i}" ${done?'':'tabindex="0" role="button"'} aria-label="${lab}"><circle cx="${X(o)}" cy="${Y(o)}" r="4" fill="transparent"/><circle class="ring" cx="${X(o)}" cy="${Y(o)}" r="1.7" fill="${done&&i==a?'var(--ball)':'var(--turf)'}" stroke="${done&&i==a?'var(--ball)':'var(--chalk)'}" stroke-width=".55"/></g>`}).join('');
- g+=`<circle cx="${X(s.ball)}" cy="${Y(s.ball)}" r="1.9" fill="var(--ball)" stroke="#1c1a08" stroke-width=".4"/>`;
+  return`<g class="o" data-i="${i}" ${done?'':'tabindex="0" role="button"'} aria-label="${lab}"><circle cx="${X(o)}" cy="${Y(o)}" r="4" fill="transparent"/><circle class="ring" cx="${X(o)}" cy="${Y(o)}" r="1.7" fill="${done&&i==a?'var(--mark)':'var(--paper)'}" stroke="${done&&i==a?'var(--mark)':'var(--ink)'}" stroke-width=".25"/></g>`}).join('');
+ g+=`<circle cx="${X(s.ball)}" cy="${Y(s.ball)}" r="1.9" fill="var(--mark)" stroke="var(--paper)" stroke-width=".3"/>`;
  if(done){const put=[];g+=s.opts.map((o,i)=>[o,i]).sort((p,q)=>Y(p[0])-Y(q[0])).map(([o,i])=>{const left=X(o)>66;let y=Y(o)+1,x=X(o)+(left?-2.6:2.6);
   while(put.some(q=>Math.abs(q[1]-y)<3.2&&Math.abs(q[0]-x)<10))y+=.5;put.push([x,y]);
-  return`<text x="${x}" y="${Math.min(y,81)}" text-anchor="${left?'end':'start'}" stroke="var(--deep)" stroke-width=".8" paint-order="stroke" ${i==best?'style="font-weight:700;fill:var(--ball)"':''}>${num(o[4])}</text>`}).join('')}
+  return`<text x="${x}" y="${Math.min(y,81)}" text-anchor="${left?'end':'start'}" stroke="var(--paper)" stroke-width=".8" paint-order="stroke" ${i==best?'style="font-size:4.4px;fill:var(--mark)"':''}>${num(o[4])}</text>`}).join('')}
  const deep=Math.min(82,Math.max(56,...[s.ball,...s.opts,...s.foes].map(p=>Y(p)+4)));$('board').setAttribute('viewBox',`0 0 80 ${deep}`);$('board').innerHTML=g;$('board').classList.toggle('done',done);
  $('who').textContent=done?s.who:`Round ${at+1} of ${S.length}`;
  $('match').textContent=`${s.team} against ${s.vs}, ${s.cup}, ${s.stage.toLowerCase()}, minute ${s.min}`;
@@ -67,7 +98,7 @@ function draw(){
   $('reveal').innerHTML=`<p>${same?`You saw the same pass as ${esc(s.who)}.`:`${esc(s.who)} went elsewhere${best==s.pick?', to the option the model rates highest':''}.`} It ${s.ok?'arrived':'was lost (dashed line)'}.${best==a&&!same?' Yours is the option the model rates highest.':''}</p>
   <p style="margin-block:8px 12px">Yours arrives ${pct(y[3])} of the time, and ${pct(y[2])} of players would choose it.${same?'':` Theirs arrives ${pct(p[3])} of the time.`}</p>`+row('Your pass',y[4],'you')+row(same?'Same pass':'Their pass',p[4])+row('Typical player',s.typical)+row('Best option',b[4])}
  const k=Object.keys(ans).filter(i=>S[i]),mean=f=>k.reduce((t,i)=>t+f(S[i],ans[i]),0)/k.length;
- $('tally').innerHTML=k.length?`<div><div class="big" style="color:var(--ball)">${mean((s,a)=>s.opts[a][4]).toFixed(1)}</div><small>your average over ${k.length}</small></div><div><div class="big">${mean(s=>s.opts[s.pick][4]).toFixed(1)}</div><small>the players’ average</small></div>`:'';
+ $('tally').innerHTML=k.length?`<div><div class="big" style="color:var(--mark)">${mean((s,a)=>s.opts[a][4]).toFixed(1)}</div><small>your average over ${k.length}</small></div><div><div class="big">${mean(s=>s.opts[s.pick][4]).toFixed(1)}</div><small>the players’ average</small></div>`:'';
  $('prev').disabled=!at;$('next').textContent=at==S.length-1?'Start again':done?'Next':'Skip';
 }
 function choose(i){if(ans[at]!=null)return;ans[at]=i;save();draw();$('next').focus({preventScroll:true})}
